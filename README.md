@@ -1,6 +1,6 @@
 # Site Pessoal
 
-Site pessoal criado com **HTML, CSS e JavaScript** durante meus estudos de programação, como parte da graduação em Análise e Desenvolvimento de Sistemas.
+Meu primeiro site pessoal, criado enquanto começo a estudar **HTML, CSS e JavaScript**, como parte da graduação em Análise e Desenvolvimento de Sistemas. É um projeto de estudo de quem está começando.
 
 ## O que tem aqui
 
